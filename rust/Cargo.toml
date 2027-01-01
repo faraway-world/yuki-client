@@ -18,3 +18,5 @@ ndarray = "0.15"
 chrono = "0.4"
 # Aligned stable version with necessary TLS features
 ort = { version = "2.0.0-rc.12", features = ["download-binaries", "tls-rustls"] }
+scraper = "0.20"
+url = "2.5"
